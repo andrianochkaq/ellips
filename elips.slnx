@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="elips.vcxproj" Id="5712efc4-0379-4ad0-ac66-928b9ea784e9" />
+</Solution>
